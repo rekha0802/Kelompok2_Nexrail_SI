@@ -1,0 +1,396 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F5F7"
+    android:clipToPadding="false"
+    android:fillViewport="true"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingBottom="36dp">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#151D28"
+            android:orientation="vertical"
+            android:paddingHorizontal="24dp"
+            android:paddingTop="26dp"
+            android:paddingBottom="64dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:letterSpacing="0.2"
+                    android:text="NEXRAIL"
+                    android:textColor="#D4AF6A"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    app:cardBackgroundColor="#1E2835"
+                    app:cardCornerRadius="12dp"
+                    app:cardElevation="0dp"
+                    app:strokeColor="#4A4535"
+                    app:strokeWidth="1dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:letterSpacing="0.1"
+                        android:paddingHorizontal="12dp"
+                        android:paddingVertical="5dp"
+                        android:text="PEMBAYARAN"
+                        android:textColor="#D4AF6A"
+                        android:textSize="10.5sp"
+                        android:textStyle="bold" />
+
+                </com.google.android.material.card.MaterialCardView>
+
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:text="Pembayaran"
+                android:textColor="#FFFFFF"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="Pilih metode pembayaran simulasi."
+                android:textColor="#B8C4D2"
+                android:textSize="13sp" />
+
+        </LinearLayout>
+
+        <!-- Kartu Total & Batas Waktu (menimpa header) -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="18dp"
+            android:layout_marginTop="-38dp"
+            app:cardBackgroundColor="#FFFFFF"
+            app:cardCornerRadius="26dp"
+            app:cardElevation="6dp"
+            app:strokeColor="#EEF0F4"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="22dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:letterSpacing="0.12"
+                    android:text="TOTAL PEMBAYARAN"
+                    android:textColor="#9A7236"
+                    android:textSize="11sp"
+                    android:textStyle="bold" />
+
+                <!-- ID ASLI: pembayaran_tv_total -->
+                <TextView
+                    android:id="@+id/pembayaran_tv_total"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Rp0"
+                    android:textColor="#151D28"
+                    android:textSize="30sp"
+                    android:textStyle="bold" />
+
+                <!-- Pemisah putus-putus -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="2dp"
+                    android:layout_marginTop="16dp"
+                    android:background="@drawable/bg_dash_line"
+                    android:layerType="software" />
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    app:cardBackgroundColor="#FBF5EA"
+                    app:cardCornerRadius="14dp"
+                    app:cardElevation="0dp"
+                    app:strokeColor="#EBDDBF"
+                    app:strokeWidth="1dp">
+
+                    <!-- ID ASLI: pembayaran_tv_waktu -->
+                    <TextView
+                        android:id="@+id/pembayaran_tv_waktu"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:lineSpacingExtra="3dp"
+                        android:paddingHorizontal="16dp"
+                        android:paddingVertical="12dp"
+                        android:text="Menghitung waktu pembayaran..."
+                        android:textColor="#9A7236"
+                        android:textSize="13sp"
+                        android:textStyle="bold" />
+
+                </com.google.android.material.card.MaterialCardView>
+
+            </LinearLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Kartu Metode Pembayaran -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="18dp"
+            android:layout_marginTop="14dp"
+            app:cardBackgroundColor="#FFFFFF"
+            app:cardCornerRadius="22dp"
+            app:cardElevation="2dp"
+            app:strokeColor="#EEF0F4"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:letterSpacing="0.1"
+                    android:text="METODE PEMBAYARAN"
+                    android:textColor="#9A7236"
+                    android:textSize="11sp"
+                    android:textStyle="bold" />
+
+                <!-- ID ASLI: pembayaran_metode -->
+                <RadioGroup
+                    android:id="@+id/pembayaran_metode"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:orientation="vertical">
+
+                    <!-- ID ASLI: pembayaran_radio_va -->
+                    <RadioButton
+                        android:id="@+id/pembayaran_radio_va"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:background="@drawable/bg_radio_metode"
+                        android:buttonTint="#9A7236"
+                        android:minHeight="56dp"
+                        android:paddingHorizontal="12dp"
+                        android:text="Virtual Account"
+                        android:textColor="#151D28"
+                        android:textSize="15sp"
+                        android:textStyle="bold" />
+
+                    <!-- ID ASLI: pembayaran_radio_qris -->
+                    <RadioButton
+                        android:id="@+id/pembayaran_radio_qris"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:background="@drawable/bg_radio_metode"
+                        android:buttonTint="#9A7236"
+                        android:minHeight="56dp"
+                        android:paddingHorizontal="12dp"
+                        android:text="QRIS"
+                        android:textColor="#151D28"
+                        android:textSize="15sp"
+                        android:textStyle="bold" />
+
+                </RadioGroup>
+
+                <!-- Pilihan Bank dan Kode VA (ID ASLI: pembayaran_layout_va) -->
+                <LinearLayout
+                    android:id="@+id/pembayaran_layout_va"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="18dp"
+                    android:orientation="vertical"
+                    android:visibility="gone">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:letterSpacing="0.08"
+                        android:text="PILIH BANK"
+                        android:textColor="#64748B"
+                        android:textSize="10.5sp"
+                        android:textStyle="bold" />
+
+                    <com.google.android.material.card.MaterialCardView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        app:cardBackgroundColor="#F8F9FB"
+                        app:cardCornerRadius="14dp"
+                        app:cardElevation="0dp"
+                        app:strokeColor="#E2E8F0"
+                        app:strokeWidth="1dp">
+
+                        <!-- ID ASLI: pembayaran_spinner_bank -->
+                        <Spinner
+                            android:id="@+id/pembayaran_spinner_bank"
+                            android:layout_width="match_parent"
+                            android:layout_height="52dp" />
+
+                    </com.google.android.material.card.MaterialCardView>
+
+                    <!-- ID ASLI: pembayaran_tv_kode_va -->
+                    <TextView
+                        android:id="@+id/pembayaran_tv_kode_va"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:background="@drawable/bg_nexrail_soft"
+                        android:lineSpacingExtra="3dp"
+                        android:padding="16dp"
+                        android:text="Pilih bank untuk melihat kode simulasi."
+                        android:textColor="#9A7236"
+                        android:textSize="13.5sp"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+
+                <!-- QR Simulasi (ID ASLI: pembayaran_layout_qris) -->
+                <LinearLayout
+                    android:id="@+id/pembayaran_layout_qris"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="18dp"
+                    android:gravity="center_horizontal"
+                    android:orientation="vertical"
+                    android:visibility="gone">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:letterSpacing="0.12"
+                        android:text="QRIS SIMULASI"
+                        android:textColor="#9A7236"
+                        android:textSize="11sp"
+                        android:textStyle="bold" />
+
+                    <com.google.android.material.card.MaterialCardView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        app:cardBackgroundColor="#FFFFFF"
+                        app:cardCornerRadius="20dp"
+                        app:cardElevation="0dp"
+                        app:strokeColor="#EBDDBF"
+                        app:strokeWidth="1.5dp">
+
+                        <!-- ID ASLI: pembayaran_iv_qris -->
+                        <ImageView
+                            android:id="@+id/pembayaran_iv_qris"
+                            android:layout_width="190dp"
+                            android:layout_height="190dp"
+                            android:contentDescription="Kode QR simulasi NexRail"
+                            android:padding="14dp"
+                            android:scaleType="fitCenter" />
+
+                    </com.google.android.material.card.MaterialCardView>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:gravity="center"
+                        android:lineSpacingExtra="3dp"
+                        android:text="Contoh QR. Tidak dapat digunakan untuk pembayaran asli."
+                        android:textColor="#64748B"
+                        android:textSize="12sp" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Keterangan Simulasi -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="18dp"
+            android:layout_marginTop="14dp"
+            android:background="@drawable/bg_nexrail_soft"
+            android:lineSpacingExtra="4dp"
+            android:padding="16dp"
+            android:text="ℹ️ Ini adalah simulasi proyek NexRail. Tidak ada uang yang ditransfer atau saldo yang terpotong."
+            android:textColor="#9A7236"
+            android:textSize="12.5sp" />
+
+        <!-- ID ASLI: pembayaran_btn_bayar -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/pembayaran_btn_bayar"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:layout_marginHorizontal="18dp"
+            android:layout_marginTop="22dp"
+            android:backgroundTint="#C59B5F"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:letterSpacing="0.02"
+            android:text="Bayar Simulasi"
+            android:textAllCaps="false"
+            android:textColor="#111827"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            app:cornerRadius="27dp"
+            app:elevation="0dp"
+            app:icon="@drawable/ic_nexrail_wallet"
+            app:iconGravity="textStart"
+            app:iconPadding="8dp"
+            app:iconTint="#151D28" />
+
+        <!-- ID ASLI: pembayaran_btn_kembali -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/pembayaran_btn_kembali"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginHorizontal="18dp"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="#FFFFFF"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:text="Kembali"
+            android:textAllCaps="false"
+            android:textColor="#9A7236"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:cornerRadius="24dp"
+            app:elevation="0dp"
+            app:strokeColor="#E5D5B5"
+            app:strokeWidth="1dp" />
+
+    </LinearLayout>
+
+</ScrollView>

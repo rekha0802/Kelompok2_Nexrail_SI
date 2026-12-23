@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "530973060303",
+    "project_id": "nexrail-90038",
+    "storage_bucket": "nexrail-90038.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:530973060303:android:bafcbc1e1208ebcef25bba",
+        "android_client_info": {
+          "package_name": "com.example.nexrail"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCyFTZjk4CN7B8cJHGt7BMUGQuJ6yz7uzI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

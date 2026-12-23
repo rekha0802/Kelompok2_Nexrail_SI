@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="56dp"
+    android:height="28dp"
+    android:viewportWidth="48"
+    android:viewportHeight="24">
+
+    <!-- Badan kereta (emas) -->
+    <path
+        android:fillColor="#C59B5F"
+        android:pathData="M3,17 L3,11 C3,9.3 4.3,8 6,8 L27,8 C33,8 38.5,11 44,16 L44,17 C44,17.6 43.6,18 43,18 L4,18 C3.4,18 3,17.6 3,17 Z" />
+
+    <!-- Strip bawah (emas tua) -->
+    <path
+        android:fillColor="#9A7236"
+        android:pathData="M3,15 H43.4 L44,16 V17 C44,17.6 43.6,18 43,18 H4 C3.4,18 3,17.6 3,17 Z" />
+
+    <!-- Jendela -->
+    <path
+        android:fillColor="#FFF8E8"
+        android:pathData="M7,10.5 h4 v3 h-4 z M13,10.5 h4 v3 h-4 z M19,10.5 h4 v3 h-4 z M25,10.5 h3.5 v3 h-3.5 z" />
+
+    <!-- Kaca depan masinis -->
+    <path
+        android:fillColor="#151D28"
+        android:pathData="M30.5,10.5 h3 l3.2,3 h-6.2 z" />
+
+    <!-- Rel -->
+    <path
+        android:fillColor="#E3CFA4"
+        android:pathData="M1,20 H47 V21.2 H1 Z" />
+
+    <!-- Garis kecepatan -->
+    <path
+        android:fillColor="#E3CFA4"
+        android:pathData="M0,10 H2 V11 H0 Z M0.5,13 H2 V14 H0.5 Z" />
+</vector>

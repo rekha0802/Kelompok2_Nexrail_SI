@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="40dp"
+    android:viewportWidth="200"
+    android:viewportHeight="40">
+
+    <!-- Barcode simulasi untuk boarding pass -->
+    <path
+        android:fillColor="#151D28"
+        android:pathData="M4,0 h2 v40 h-2 z M9,0 h2 v40 h-2 z M13,0 h1 v40 h-1 z M17,0 h3 v40 h-3 z M22,0 h1 v40 h-1 z M26,0 h2 v40 h-2 z M30,0 h1 v40 h-1 z M32,0 h3 v40 h-3 z M38,0 h2 v40 h-2 z M42,0 h3 v40 h-3 z M46,0 h3 v40 h-3 z M50,0 h1 v40 h-1 z M52,0 h1 v40 h-1 z M55,0 h3 v40 h-3 z M59,0 h2 v40 h-2 z M63,0 h2 v40 h-2 z M67,0 h3 v40 h-3 z M72,0 h2 v40 h-2 z M77,0 h1 v40 h-1 z M79,0 h2 v40 h-2 z M83,0 h2 v40 h-2 z M86,0 h2 v40 h-2 z M90,0 h1 v40 h-1 z M93,0 h1 v40 h-1 z M95,0 h3 v40 h-3 z M99,0 h2 v40 h-2 z M102,0 h2 v40 h-2 z M107,0 h1 v40 h-1 z M109,0 h1 v40 h-1 z M112,0 h1 v40 h-1 z M114,0 h2 v40 h-2 z M119,0 h2 v40 h-2 z M124,0 h1 v40 h-1 z M127,0 h2 v40 h-2 z M131,0 h1 v40 h-1 z M134,0 h2 v40 h-2 z M137,0 h2 v40 h-2 z M140,0 h1 v40 h-1 z M143,0 h1 v40 h-1 z M145,0 h1 v40 h-1 z M149,0 h2 v40 h-2 z M153,0 h3 v40 h-3 z M158,0 h2 v40 h-2 z M162,0 h1 v40 h-1 z M166,0 h2 v40 h-2 z M169,0 h2 v40 h-2 z M174,0 h1 v40 h-1 z M176,0 h2 v40 h-2 z M180,0 h1 v40 h-1 z M183,0 h1 v40 h-1 z M187,0 h3 v40 h-3 z M191,0 h1 v40 h-1 z M194,0 h1 v40 h-1 z" />
+</vector>

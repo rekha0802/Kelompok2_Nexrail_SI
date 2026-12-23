@@ -1,0 +1,12 @@
+<resources>
+    <style name="ThemeOverlay.NexRail.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorPrimary">#9A7236</item>
+        <item name="colorOnSurface">#151D28</item>
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="shapeAppearanceOverlay">@style/NexRailDialogCorners</item>
+    </style>
+    <style name="NexRailDialogCorners">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">24dp</item>
+    </style>
+</resources>

@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/main"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#F3F5F7" android:fillViewport="true" android:scrollbars="none">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:paddingBottom="28dp">
+        <FrameLayout android:layout_width="match_parent" android:layout_height="230dp"
+            android:background="@drawable/bg_admin_header_premium" android:clipToOutline="true">
+            <ImageView android:layout_width="match_parent" android:layout_height="match_parent"
+                android:src="@drawable/kereta_masa_depan" android:scaleType="centerCrop"
+                android:contentDescription="" android:importantForAccessibility="no" />
+            <View android:layout_width="match_parent" android:layout_height="match_parent"
+                android:background="@drawable/bg_admin_hero_scrim" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+                android:orientation="vertical" android:paddingHorizontal="24dp" android:paddingTop="22dp" android:paddingBottom="25dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:gravity="center_vertical" android:orientation="horizontal">
+                    <ImageView android:layout_width="38dp" android:layout_height="38dp"
+                        android:src="@drawable/nexrail" android:scaleType="fitCenter" android:contentDescription="Logo NexRail" />
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:layout_marginStart="11dp" android:text="NEXRAIL"
+                        android:letterSpacing="0.18" android:textSize="17sp" android:textStyle="bold" android:textColor="#E1C38B" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:background="@drawable/bg_badge" android:paddingHorizontal="12dp" android:paddingVertical="6dp"
+                        android:text="ADMIN" android:textColor="#E1C38B" android:textSize="10sp" android:textStyle="bold" />
+                </LinearLayout>
+                <Space android:layout_width="1dp" android:layout_height="0dp" android:layout_weight="1" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="Ruang operasional" android:textColor="#FFFFFF" android:textSize="26sp" android:textStyle="bold" />
+                <TextView android:id="@+id/admin_tv_email" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp" android:maxLines="1" android:ellipsize="end"
+                    android:text="Memeriksa akun..." android:textColor="#D2DCE6" android:textSize="13sp" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp" android:text="Kelola perjalanan dan layanan NexRail" android:textColor="#AEBCCB" android:textSize="12sp" />
+            </LinearLayout>
+        </FrameLayout>
+        <com.google.android.material.card.MaterialCardView android:id="@+id/admin_menu_card" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginHorizontal="18dp" android:layout_marginTop="18dp" app:cardBackgroundColor="#FFFFFF"
+            app:cardCornerRadius="24dp" app:cardElevation="1dp" app:strokeColor="#E8EDF1" app:strokeWidth="1dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:paddingHorizontal="18dp" android:paddingTop="18dp" android:paddingBottom="12dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="MENU OPERASIONAL" android:letterSpacing="0.12" android:textColor="#9A7236" android:textSize="10sp" android:textStyle="bold" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5dp"
+                    android:layout_marginBottom="8dp" android:text="Apa yang ingin dikelola?" android:textColor="#172334" android:textSize="19sp" android:textStyle="bold" />
+                <LinearLayout
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:gravity="center_vertical" android:orientation="horizontal"
+                    android:minHeight="68dp" android:paddingVertical="6dp">
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/admin_btn_jadwal" android:layout_width="48dp" android:layout_height="48dp"
+                        android:minWidth="0dp" android:padding="0dp" android:insetTop="0dp" android:insetBottom="0dp"
+                        android:backgroundTint="#F7F1E7" android:contentDescription="Buka menu Jadwal &amp; rute"
+                        app:cornerRadius="16dp" app:elevation="0dp" app:icon="@drawable/ic_nexrail_clock"
+                        app:iconSize="20dp" app:iconPadding="0dp" app:iconGravity="textStart" app:iconTint="#99743E" />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:layout_marginStart="14dp" android:orientation="vertical">
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:text="Jadwal &amp; rute" android:textColor="#172334" android:textSize="15sp" android:textStyle="bold" />
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:layout_marginTop="3dp" android:text="Atur jadwal dan status kereta" android:textColor="#718094" android:textSize="12sp" />
+                    </LinearLayout>
+                    <ImageView android:layout_width="18dp" android:layout_height="18dp" android:layout_marginStart="8dp"
+                        android:contentDescription="" android:importantForAccessibility="no" android:src="@drawable/ic_chevron_right" app:tint="#9AA7B4" />
+                </LinearLayout>
+                <LinearLayout
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:gravity="center_vertical" android:orientation="horizontal"
+                    android:minHeight="68dp" android:paddingVertical="6dp">
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/admin_btn_pesanan" android:layout_width="48dp" android:layout_height="48dp"
+                        android:minWidth="0dp" android:padding="0dp" android:insetTop="0dp" android:insetBottom="0dp"
+                        android:backgroundTint="#F7F1E7" android:contentDescription="Buka menu Pesanan &amp; tiket"
+                        app:cornerRadius="16dp" app:elevation="0dp" app:icon="@drawable/ic_nexrail_history"
+                        app:iconSize="20dp" app:iconPadding="0dp" app:iconGravity="textStart" app:iconTint="#99743E" />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:layout_marginStart="14dp" android:orientation="vertical">
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:text="Pesanan &amp; tiket" android:textColor="#172334" android:textSize="15sp" android:textStyle="bold" />
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:layout_marginTop="3dp" android:text="Lihat transaksi dan penumpang" android:textColor="#718094" android:textSize="12sp" />
+                    </LinearLayout>
+                    <ImageView android:layout_width="18dp" android:layout_height="18dp" android:layout_marginStart="8dp"
+                        android:contentDescription="" android:importantForAccessibility="no" android:src="@drawable/ic_chevron_right" app:tint="#9AA7B4" />
+                </LinearLayout>
+                <LinearLayout
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:gravity="center_vertical" android:orientation="horizontal"
+                    android:minHeight="68dp" android:paddingVertical="6dp">
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/admin_btn_harga" android:layout_width="48dp" android:layout_height="48dp"
+                        android:minWidth="0dp" android:padding="0dp" android:insetTop="0dp" android:insetBottom="0dp"
+                        android:backgroundTint="#F7F1E7" android:contentDescription="Buka menu Harga tiket"
+                        app:cornerRadius="16dp" app:elevation="0dp" app:icon="@drawable/ic_nexrail_wallet"
+                        app:iconSize="20dp" app:iconPadding="0dp" app:iconGravity="textStart" app:iconTint="#99743E" />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:layout_marginStart="14dp" android:orientation="vertical">
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:text="Harga tiket" android:textColor="#172334" android:textSize="15sp" android:textStyle="bold" />
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:layout_marginTop="3dp" android:text="Atur tarif berdasarkan rute dan kelas" android:textColor="#718094" android:textSize="12sp" />
+                    </LinearLayout>
+                    <ImageView android:layout_width="18dp" android:layout_height="18dp" android:layout_marginStart="8dp"
+                        android:contentDescription="" android:importantForAccessibility="no" android:src="@drawable/ic_chevron_right" app:tint="#9AA7B4" />
+                </LinearLayout>
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp"
+                    android:text="Pilih menu untuk melihat dan mengelola data." android:textColor="#8391A2" android:textSize="11sp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.button.MaterialButton android:id="@+id/admin_btn_keluar"
+            android:layout_width="match_parent" android:layout_height="54dp" android:layout_marginHorizontal="18dp" android:layout_marginTop="18dp"
+            android:backgroundTint="#E9EDF1" android:text="Keluar akun" android:textAllCaps="false" android:textColor="#25374A"
+            android:textStyle="bold" android:textSize="14sp" app:cornerRadius="18dp" app:elevation="0dp"
+            app:icon="@drawable/ic_nexrail_logout" app:iconSize="18dp" app:iconTint="#6A7889" app:iconGravity="textStart" />
+    </LinearLayout>
+</ScrollView>
