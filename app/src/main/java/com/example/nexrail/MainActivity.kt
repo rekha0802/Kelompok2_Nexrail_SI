@@ -41,6 +41,9 @@ class MainActivity : AppCompatActivity() {
         }
 
         val btnMulai: Button = findViewById(R.id.btn_mulai)
+        findViewById<android.view.View>(R.id.main_btn_tema).setOnClickListener {
+            NexRailTampilan.pilih(this)
+        }
 
         // Navigasi ke Halaman Login / Masuk
         btnMulai.setOnClickListener {

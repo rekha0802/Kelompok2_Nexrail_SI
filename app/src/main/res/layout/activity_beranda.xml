@@ -60,17 +60,28 @@
 
                 </LinearLayout>
 
-                <TextView
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/beranda_btn_tema"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
                     android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:background="@drawable/bg_badge"
-                    android:letterSpacing="0.1"
-                    android:paddingHorizontal="14dp"
-                    android:paddingVertical="6dp"
-                    android:text="EKSPRES"
+                    android:layout_height="48dp"
+                    android:contentDescription="Pilih tampilan terang atau gelap"
+                    android:insetTop="0dp"
+                    android:insetBottom="0dp"
+                    android:minWidth="0dp"
+                    android:paddingHorizontal="12dp"
+                    android:text="Tema"
+                    android:textAllCaps="false"
                     android:textColor="#D4AF6A"
-                    android:textSize="10.5sp"
-                    android:textStyle="bold" />
+                    android:textSize="12sp"
+                    app:backgroundTint="#202C3A"
+                    app:cornerRadius="24dp"
+                    app:icon="@drawable/ic_nexrail_theme"
+                    app:iconPadding="6dp"
+                    app:iconSize="18dp"
+                    app:iconTint="#D4AF6A"
+                    app:strokeColor="#6E5B37"
+                    app:strokeWidth="1dp" />
 
             </LinearLayout>
 

@@ -164,8 +164,6 @@ class AkunActivity : AppCompatActivity() {
             0xFFFBF6EE.toInt()
         )
 
-        val btnTema = buatTombol("Tampilan terang / gelap", 0xFFFFFFFF.toInt())
-
         val btnKeluar = buatTombol(
             "Keluar Akun",
             0xFFF8E5E5.toInt()
@@ -199,14 +197,12 @@ class AkunActivity : AppCompatActivity() {
         gayaMenu(btnDaftarPenumpang, R.drawable.ic_nexrail_passenger)
         gayaMenu(btnInfoLayanan, R.drawable.ic_nexrail_info)
         gayaMenu(btnKeluar, R.drawable.ic_nexrail_logout)
-        gayaMenu(btnTema, R.drawable.ic_nexrail_theme)
         wadahPenumpang.layoutParams = LinearLayout.LayoutParams(
             LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT
         ).apply { setMargins(0, dp(4), 0, dp(8)) }
         menuAkun.addView(btnDaftarPenumpang)
         menuAkun.addView(wadahPenumpang)
         menuAkun.addView(btnInfoLayanan)
-        menuAkun.addView(btnTema)
         menuAkun.addView(btnKeluar)
         wadahAkun.addView(menuAkun, wadahAkun.indexOfChild(btnKembali))
 
@@ -247,7 +243,7 @@ class AkunActivity : AppCompatActivity() {
             findViewById<TextView>(R.id.akun_info_deskripsi).setTextColor(redup)
             menuAkun.background = sudut(kartu, 18)
             wadahPenumpang.background = sudut(bidang, 18)
-            listOf(btnDaftarPenumpang, btnInfoLayanan, btnTema, btnKeluar).forEach {
+            listOf(btnDaftarPenumpang, btnInfoLayanan, btnKeluar).forEach {
                 it.backgroundTintList = ColorStateList.valueOf(kartu)
                 it.setTextColor(utama)
             }
@@ -263,7 +259,6 @@ class AkunActivity : AppCompatActivity() {
             }
         }
         terapkanTemaAkun(NexRailTampilan.gelap(this))
-        btnTema.setOnClickListener { NexRailTampilan.pilih(this) { gelap -> terapkanTemaAkun(gelap) } }
 
         btnDaftarPenumpang.setOnClickListener {
             if (daftarTerbuka) {

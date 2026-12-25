@@ -35,6 +35,9 @@ class BerandaActivity : AppCompatActivity() {
             isAppearanceLightNavigationBars = !NexRailTampilan.gelap(this@BerandaActivity)
         }
         setContentView(R.layout.activity_beranda)
+        findViewById<View>(R.id.beranda_btn_tema).setOnClickListener {
+            NexRailTampilan.pilih(this)
+        }
 
         ViewCompat.setOnApplyWindowInsetsListener(
             findViewById(R.id.main)
@@ -184,19 +187,22 @@ class BerandaActivity : AppCompatActivity() {
             "Denpasar"
         )
 
-        // Kartu pencarian berwarna putih, jadi teks dan daftar harus kontras.
+        // Warna pilihan stasiun mengikuti tema kartu pencarian.
         val adapterStasiun = object : ArrayAdapter<String>(
             this, android.R.layout.simple_spinner_item, daftarStasiun
         ) {
             override fun getView(position: Int, convertView: View?, parent: ViewGroup): View {
                 return super.getView(position, convertView, parent).also {
-                    (it as TextView).setTextColor(0xFF151D28.toInt())
+                    (it as TextView).setTextColor(
+                        if (NexRailTampilan.gelap(this@BerandaActivity)) 0xFFF5F7FA.toInt() else 0xFF151D28.toInt()
+                    )
                 }
             }
             override fun getDropDownView(position: Int, convertView: View?, parent: ViewGroup): View {
                 return super.getDropDownView(position, convertView, parent).also {
-                    (it as TextView).setTextColor(0xFF151D28.toInt())
-                    it.setBackgroundColor(0xFFFFFFFF.toInt())
+                    val gelap = NexRailTampilan.gelap(this@BerandaActivity)
+                    (it as TextView).setTextColor(if (gelap) 0xFFF5F7FA.toInt() else 0xFF151D28.toInt())
+                    it.setBackgroundColor(if (gelap) 0xFF263649.toInt() else 0xFFFFFFFF.toInt())
                     val density = resources.displayMetrics.density
                     it.setPadding((14 * density).toInt(), (12 * density).toInt(),
                         (14 * density).toInt(), (12 * density).toInt())
